@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="snapStep" type="Int">
+            <default>5</default>
+        </entry>
+        <entry name="contrastMin" type="Int">
+            <default>25</default>
+        </entry>
+        <entry name="syncAllByDefault" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="showPresets" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showInputSelector" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showTickMarks" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showNudgeButtons" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="wheelAction" type="String">
+            <default>brightness</default>
+        </entry>
+        <entry name="preset1Name" type="String">
+            <default>Night</default>
+        </entry>
+        <entry name="preset1Brightness" type="Int">
+            <default>0</default>
+        </entry>
+        <entry name="preset1Contrast" type="Int">
+            <default>25</default>
+        </entry>
+        <entry name="preset2Name" type="String">
+            <default>Low</default>
+        </entry>
+        <entry name="preset2Brightness" type="Int">
+            <default>0</default>
+        </entry>
+        <entry name="preset2Contrast" type="Int">
+            <default>50</default>
+        </entry>
+        <entry name="preset3Name" type="String">
+            <default>Work</default>
+        </entry>
+        <entry name="preset3Brightness" type="Int">
+            <default>0</default>
+        </entry>
+        <entry name="preset3Contrast" type="Int">
+            <default>75</default>
+        </entry>
+        <entry name="preset4Name" type="String">
+            <default>Day</default>
+        </entry>
+        <entry name="preset4Brightness" type="Int">
+            <default>25</default>
+        </entry>
+        <entry name="preset4Contrast" type="Int">
+            <default>75</default>
+        </entry>
+    </group>
+</kcfg>

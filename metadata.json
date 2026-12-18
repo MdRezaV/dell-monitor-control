@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "mdrezav@gmail.com",
+                "Name": "MdRezaV"
+            }
+        ],
+        "BugReportUrl": "https://github.com/MdRezaV/dell-monitor-control/issues",
+        "Category": "System Information",
+        "Description": "Adjust brightness, contrast, presets, and input source for Dell monitors via ddcutil",
+        "EnabledByDefault": false,
+        "Icon": "video-display-brightness",
+        "Id": "local.dell.monitor.control",
+        "License": "GPL-2.0+",
+        "Name": "Dell Monitor Control",
+        "Version": "2.1.0",
+        "Website": "https://github.com/MdRezaV/dell-monitor-control"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

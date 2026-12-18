@@ -1,0 +1,15 @@
+# Plasma package artifacts
+*.plasmoid
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local caches / temp files
+.cache/
+*.log
